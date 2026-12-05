@@ -1,0 +1,22 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    level: 8
+    paths:
+        - Console
+        - Gallery
+        - Http
+        - Install
+        - Livewire
+        - Support
+        - BlogLivewireServiceProvider.php
+        - ScreenComponents.php
+        - ScreenMap.php
+        - ScreenRoutes.php
+        - config
+        - routes
+        - tests
+    excludePaths:
+        - tests/browser/support/host-overlay/*
+    treatPhpDocTypesAsCertain: false
